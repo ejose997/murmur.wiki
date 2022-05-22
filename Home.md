@@ -1,1 +1,1 @@
-Welcome to the murmur wiki!
+Welcome to the murmur's CLI  wiki!
