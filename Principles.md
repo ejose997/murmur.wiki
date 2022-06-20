@@ -1,0 +1,14 @@
+- `Plain Text` should be first class citizen ( Markdown )
+    - Allow any application to parse files
+    - Gain platform independence
+- There should be a minimal core API and all other features should be plugins on this API
+    - Allow other developers to make changes
+    - Make the addition of features easier
+- `Search` should be a first class citizen
+    - Support regular expression
+    - Support fuzzy search’s
+    - Support logical searches ?
+- Notes should be organized both in [ `Hierarchy` `Connections` `Category/Tags` ]
+- All configuration should be `.json` files
+- There should exist a design language to diagrams
+- There should exist a design language for plots
