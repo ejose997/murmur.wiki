@@ -19,6 +19,7 @@
 - It would be useful to do some research into spaced repetition
 ## Bookmarks 
 - ` murmur mark add link`
+- https://ogp.me/
 ## Encryption
 - ` murmur encrypt --package`
 ## Views
@@ -28,6 +29,11 @@
 ` murmur history ..`
 ## Configuration
 ` murmur config`
+
+# Inspiration
+- https://github.com/xwmx/nb
+- https://obsidian.md/
+- https://raindrop.io/ 
 
 
 
