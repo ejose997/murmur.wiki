@@ -10,11 +10,13 @@
 - ` murmur template add`
 ## Static Site Deployment
 - ` murmur serve` 
+- We can use `css` (https://github.com/oxalorg/sakura) 
 ## Back Up
 - ` murmur backup --package`
 ## Flash Cards
 - ` murmur flash add --back --front --deck --package`
 - ` murmur flash deckName`
+- It would be useful to do some research into spaced repetition
 ## Bookmarks 
 - ` murmur mark add link`
 ## Encryption
