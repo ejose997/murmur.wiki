@@ -1,6 +1,7 @@
 ## Basic Notes
 - ` murmur add --title --content --tags --filename --apply-template --package`
 - ` murmur ls --tags`
+- ` murmur pin fileName`
 ## Bidirectional Links
 - ` murmur link fileOne fileTwo`
 - ` murmur link ls fileOne`
@@ -16,9 +17,13 @@
 - ` murmur flash deckName`
 ## Bookmarks 
 - ` murmur mark add link`
+## Encryption
+- ` murmur encrypt --package`
 ## Views
 ` murmur view add viewName --expression "tags:name && tags:name || package:name"`
 ` murmur view computer_science`
+## History
+` murmur history ..`
 
 
 
