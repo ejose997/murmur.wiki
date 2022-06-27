@@ -24,6 +24,8 @@
 ` murmur view computer_science`
 ## History
 ` murmur history ..`
+## Configuration
+` murmur config`
 
 
 
