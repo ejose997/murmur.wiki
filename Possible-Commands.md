@@ -1,21 +1,21 @@
 ## Basic Notes
-` murmur add --title --content --tags --filename --apply-template --package`
-` murmur ls --tags`
+- ` murmur add --title --content --tags --filename --apply-template --package`
+- ` murmur ls --tags`
 ## Bidirectional Links
-` murmur link fileOne fileTwo`
-` murmur link ls fileOne`
+- ` murmur link fileOne fileTwo`
+- ` murmur link ls fileOne`
 ## Templates
-` murmur template ls`
-` murmur template add`
+- ` murmur template ls`
+- ` murmur template add`
 ## Static Site Deployment
-` murmur serve` 
+- ` murmur serve` 
 ## Back Up
-` murmur backup --package`
+- ` murmur backup --package`
 ## Flash Cards
-` murmur flash add --back --front --deck --package`
-` murmur flash deckName`
+- ` murmur flash add --back --front --deck --package`
+- ` murmur flash deckName`
 ## Bookmarks 
-` murmur mark add link`
+- ` murmur mark add link`
 ## Views
 ` murmur view add viewName --expression "tags:name && tags:name || package:name"`
 ` murmur view computer_science`
